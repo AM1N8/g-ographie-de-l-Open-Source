@@ -1,0 +1,8 @@
+{
+  "snapshot": "2026-10-24T232431.842267Z-e6b49e89",
+  "reference_preparation": "b41a504449cfd615",
+  "csv_files": 16,
+  "unmatched_rows": 31,
+  "identical_to_reference": true,
+  "different_files": []
+}

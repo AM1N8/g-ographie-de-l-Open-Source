@@ -1,0 +1,295 @@
+wb_iso3,wb_iso2,year,population,name,reason
+AFE,ZH,2025,788844284,Africa Eastern and Southern,WB_region_NA_aggregate
+AFE,ZH,2024,769280888,Africa Eastern and Southern,WB_region_NA_aggregate
+AFE,ZH,2023,750491370,Africa Eastern and Southern,WB_region_NA_aggregate
+AFE,ZH,2022,731821393,Africa Eastern and Southern,WB_region_NA_aggregate
+AFE,ZH,2021,713090928,Africa Eastern and Southern,WB_region_NA_aggregate
+AFE,ZH,2020,694446100,Africa Eastern and Southern,WB_region_NA_aggregate
+AFW,ZI,2025,532809933,Africa Western and Central,WB_region_NA_aggregate
+AFW,ZI,2024,520655398,Africa Western and Central,WB_region_NA_aggregate
+AFW,ZI,2023,508318102,Africa Western and Central,WB_region_NA_aggregate
+AFW,ZI,2022,496366058,Africa Western and Central,WB_region_NA_aggregate
+AFW,ZI,2021,484978794,Africa Western and Central,WB_region_NA_aggregate
+AFW,ZI,2020,473687685,Africa Western and Central,WB_region_NA_aggregate
+ARB,1A,2025,503356133,Arab World,WB_region_NA_aggregate
+ARB,1A,2024,492612632,Arab World,WB_region_NA_aggregate
+ARB,1A,2023,482105978,Arab World,WB_region_NA_aggregate
+ARB,1A,2022,471352066,Arab World,WB_region_NA_aggregate
+ARB,1A,2021,460646603,Arab World,WB_region_NA_aggregate
+ARB,1A,2020,453723239,Arab World,WB_region_NA_aggregate
+CSS,S3,2025,4556558,Caribbean small states,WB_region_NA_aggregate
+CSS,S3,2024,4539060,Caribbean small states,WB_region_NA_aggregate
+CSS,S3,2023,4519904,Caribbean small states,WB_region_NA_aggregate
+CSS,S3,2022,4497310,Caribbean small states,WB_region_NA_aggregate
+CSS,S3,2021,4479167,Caribbean small states,WB_region_NA_aggregate
+CSS,S3,2020,4459302,Caribbean small states,WB_region_NA_aggregate
+CEB,B8,2025,99814596,Central Europe and the Baltics,WB_region_NA_aggregate
+CEB,B8,2024,100061963,Central Europe and the Baltics,WB_region_NA_aggregate
+CEB,B8,2023,100183707,Central Europe and the Baltics,WB_region_NA_aggregate
+CEB,B8,2022,100071871,Central Europe and the Baltics,WB_region_NA_aggregate
+CEB,B8,2021,100205732,Central Europe and the Baltics,WB_region_NA_aggregate
+CEB,B8,2020,101215763,Central Europe and the Baltics,WB_region_NA_aggregate
+EAR,V2,2025,3592750579,Early-demographic dividend,WB_region_NA_aggregate
+EAR,V2,2024,3552306404,Early-demographic dividend,WB_region_NA_aggregate
+EAR,V2,2023,3511607650,Early-demographic dividend,WB_region_NA_aggregate
+EAR,V2,2022,3470644834,Early-demographic dividend,WB_region_NA_aggregate
+EAR,V2,2021,3432026092,Early-demographic dividend,WB_region_NA_aggregate
+EAR,V2,2020,3396051187,Early-demographic dividend,WB_region_NA_aggregate
+EAS,Z4,2025,2390873921,East Asia & Pacific,WB_region_NA_aggregate
+EAS,Z4,2024,2388319468,East Asia & Pacific,WB_region_NA_aggregate
+EAS,Z4,2023,2384441485,East Asia & Pacific,WB_region_NA_aggregate
+EAS,Z4,2022,2379617118,East Asia & Pacific,WB_region_NA_aggregate
+EAS,Z4,2021,2375117716,East Asia & Pacific,WB_region_NA_aggregate
+EAS,Z4,2020,2369420882,East Asia & Pacific,WB_region_NA_aggregate
+EAP,4E,2025,2143908411,East Asia & Pacific (excluding high income),WB_region_NA_aggregate
+EAP,4E,2024,2141122258,East Asia & Pacific (excluding high income),WB_region_NA_aggregate
+EAP,4E,2023,2137527754,East Asia & Pacific (excluding high income),WB_region_NA_aggregate
+EAP,4E,2022,2133560408,East Asia & Pacific (excluding high income),WB_region_NA_aggregate
+EAP,4E,2021,2128553744,East Asia & Pacific (excluding high income),WB_region_NA_aggregate
+EAP,4E,2020,2121866294,East Asia & Pacific (excluding high income),WB_region_NA_aggregate
+TEA,T4,2025,2117367063,East Asia & Pacific (IDA & IBRD countries),WB_region_NA_aggregate
+TEA,T4,2024,2114653077,East Asia & Pacific (IDA & IBRD countries),WB_region_NA_aggregate
+TEA,T4,2023,2111139152,East Asia & Pacific (IDA & IBRD countries),WB_region_NA_aggregate
+TEA,T4,2022,2107261123,East Asia & Pacific (IDA & IBRD countries),WB_region_NA_aggregate
+TEA,T4,2021,2102350702,East Asia & Pacific (IDA & IBRD countries),WB_region_NA_aggregate
+TEA,T4,2020,2095759417,East Asia & Pacific (IDA & IBRD countries),WB_region_NA_aggregate
+EMU,XC,2025,358664361,Euro area,WB_region_NA_aggregate
+EMU,XC,2024,357603357,Euro area,WB_region_NA_aggregate
+EMU,XC,2023,356209318,Euro area,WB_region_NA_aggregate
+EMU,XC,2022,354666175,Euro area,WB_region_NA_aggregate
+EMU,XC,2021,353715415,Euro area,WB_region_NA_aggregate
+EMU,XC,2020,353536838,Euro area,WB_region_NA_aggregate
+ECS,Z7,2025,932525035,Europe & Central Asia,WB_region_NA_aggregate
+ECS,Z7,2024,928566925,Europe & Central Asia,WB_region_NA_aggregate
+ECS,Z7,2023,924805070,Europe & Central Asia,WB_region_NA_aggregate
+ECS,Z7,2022,924267385,Europe & Central Asia,WB_region_NA_aggregate
+ECS,Z7,2021,924375980,Europe & Central Asia,WB_region_NA_aggregate
+ECS,Z7,2020,923660463,Europe & Central Asia,WB_region_NA_aggregate
+ECA,7E,2025,253280471,Europe & Central Asia (excluding high income),WB_region_NA_aggregate
+ECA,7E,2024,250394482,Europe & Central Asia (excluding high income),WB_region_NA_aggregate
+ECA,7E,2023,248718948,Europe & Central Asia (excluding high income),WB_region_NA_aggregate
+ECA,7E,2022,250514347,Europe & Central Asia (excluding high income),WB_region_NA_aggregate
+ECA,7E,2021,251867727,Europe & Central Asia (excluding high income),WB_region_NA_aggregate
+ECA,7E,2020,250351240,Europe & Central Asia (excluding high income),WB_region_NA_aggregate
+TEC,T7,2025,462559433,Europe & Central Asia (IDA & IBRD countries),WB_region_NA_aggregate
+TEC,T7,2024,459982788,Europe & Central Asia (IDA & IBRD countries),WB_region_NA_aggregate
+TEC,T7,2023,458599775,Europe & Central Asia (IDA & IBRD countries),WB_region_NA_aggregate
+TEC,T7,2022,460942269,Europe & Central Asia (IDA & IBRD countries),WB_region_NA_aggregate
+TEC,T7,2021,463104389,Europe & Central Asia (IDA & IBRD countries),WB_region_NA_aggregate
+TEC,T7,2020,462842288,Europe & Central Asia (IDA & IBRD countries),WB_region_NA_aggregate
+EUU,EU,2025,451127411,European Union,WB_region_NA_aggregate
+EUU,EU,2024,450228188,European Union,WB_region_NA_aggregate
+EUU,EU,2023,448897545,European Union,WB_region_NA_aggregate
+EUU,EU,2022,447203596,European Union,WB_region_NA_aggregate
+EUU,EU,2021,446228281,European Union,WB_region_NA_aggregate
+EUU,EU,2020,446870959,European Union,WB_region_NA_aggregate
+FCV,F2,2025,1103451863,"Fragility, Conflict, and Violence (FCV) situations",WB_region_NA_aggregate
+FCV,F2,2024,1078261697,"Fragility, Conflict, and Violence (FCV) situations",WB_region_NA_aggregate
+FCV,F2,2023,1054625719,"Fragility, Conflict, and Violence (FCV) situations",WB_region_NA_aggregate
+FCV,F2,2022,1034802200,"Fragility, Conflict, and Violence (FCV) situations",WB_region_NA_aggregate
+FCV,F2,2021,1015788062,"Fragility, Conflict, and Violence (FCV) situations",WB_region_NA_aggregate
+FCV,F2,2020,994374267,"Fragility, Conflict, and Violence (FCV) situations",WB_region_NA_aggregate
+HPC,XE,2025,965148593,Heavily indebted poor countries (HIPC),WB_region_NA_aggregate
+HPC,XE,2024,940304348,Heavily indebted poor countries (HIPC),WB_region_NA_aggregate
+HPC,XE,2023,916223767,Heavily indebted poor countries (HIPC),WB_region_NA_aggregate
+HPC,XE,2022,892885172,Heavily indebted poor countries (HIPC),WB_region_NA_aggregate
+HPC,XE,2021,869987833,Heavily indebted poor countries (HIPC),WB_region_NA_aggregate
+HPC,XE,2020,846861642,Heavily indebted poor countries (HIPC),WB_region_NA_aggregate
+HIC,XD,2025,1423739902,High income,WB_region_NA_aggregate
+HIC,XD,2024,1417926222,High income,WB_region_NA_aggregate
+HIC,XD,2023,1408138595,High income,WB_region_NA_aggregate
+HIC,XD,2022,1398027812,High income,WB_region_NA_aggregate
+HIC,XD,2021,1391809845,High income,WB_region_NA_aggregate
+HIC,XD,2020,1393469256,High income,WB_region_NA_aggregate
+IBD,XF,2025,5006926951,IBRD only,WB_region_NA_aggregate
+IBD,XF,2024,4979670326,IBRD only,WB_region_NA_aggregate
+IBD,XF,2023,4952209753,IBRD only,WB_region_NA_aggregate
+IBD,XF,2022,4928196300,IBRD only,WB_region_NA_aggregate
+IBD,XF,2021,4905212516,IBRD only,WB_region_NA_aggregate
+IBD,XF,2020,4878296727,IBRD only,WB_region_NA_aggregate
+IBT,ZT,2025,6993790788,IDA & IBRD total,WB_region_NA_aggregate
+IBT,ZT,2024,6925362193,IDA & IBRD total,WB_region_NA_aggregate
+IBT,ZT,2023,6857438587,IDA & IBRD total,WB_region_NA_aggregate
+IBT,ZT,2022,6793703268,IDA & IBRD total,WB_region_NA_aggregate
+IBT,ZT,2021,6731708832,IDA & IBRD total,WB_region_NA_aggregate
+IBT,ZT,2020,6665588686,IDA & IBRD total,WB_region_NA_aggregate
+IDB,XH,2025,689783382,IDA blend,WB_region_NA_aggregate
+IDB,XH,2024,676957651,IDA blend,WB_region_NA_aggregate
+IDB,XH,2023,664395892,IDA blend,WB_region_NA_aggregate
+IDB,XH,2022,651895919,IDA blend,WB_region_NA_aggregate
+IDB,XH,2021,639196319,IDA blend,WB_region_NA_aggregate
+IDB,XH,2020,626440308,IDA blend,WB_region_NA_aggregate
+IDX,XI,2025,1297080455,IDA only,WB_region_NA_aggregate
+IDX,XI,2024,1268734216,IDA only,WB_region_NA_aggregate
+IDX,XI,2023,1240832942,IDA only,WB_region_NA_aggregate
+IDX,XI,2022,1213611049,IDA only,WB_region_NA_aggregate
+IDX,XI,2021,1187299997,IDA only,WB_region_NA_aggregate
+IDX,XI,2020,1160851651,IDA only,WB_region_NA_aggregate
+IDA,XG,2025,1986863837,IDA total,WB_region_NA_aggregate
+IDA,XG,2024,1945691867,IDA total,WB_region_NA_aggregate
+IDA,XG,2023,1905228834,IDA total,WB_region_NA_aggregate
+IDA,XG,2022,1865506968,IDA total,WB_region_NA_aggregate
+IDA,XG,2021,1826496316,IDA total,WB_region_NA_aggregate
+IDA,XG,2020,1787291959,IDA total,WB_region_NA_aggregate
+LTE,V3,2025,2330425681,Late-demographic dividend,WB_region_NA_aggregate
+LTE,V3,2024,2328876323,Late-demographic dividend,WB_region_NA_aggregate
+LTE,V3,2023,2326294294,Late-demographic dividend,WB_region_NA_aggregate
+LTE,V3,2022,2323799602,Late-demographic dividend,WB_region_NA_aggregate
+LTE,V3,2021,2320127658,Late-demographic dividend,WB_region_NA_aggregate
+LTE,V3,2020,2316152452,Late-demographic dividend,WB_region_NA_aggregate
+LCN,ZJ,2025,666592570,Latin America & Caribbean ,WB_region_NA_aggregate
+LCN,ZJ,2024,662185614,Latin America & Caribbean ,WB_region_NA_aggregate
+LCN,ZJ,2023,657616519,Latin America & Caribbean ,WB_region_NA_aggregate
+LCN,ZJ,2022,653108131,Latin America & Caribbean ,WB_region_NA_aggregate
+LCN,ZJ,2021,649236092,Latin America & Caribbean ,WB_region_NA_aggregate
+LCN,ZJ,2020,645498187,Latin America & Caribbean ,WB_region_NA_aggregate
+LAC,XJ,2025,626808315,Latin America & Caribbean (excluding high income),WB_region_NA_aggregate
+LAC,XJ,2024,622564181,Latin America & Caribbean (excluding high income),WB_region_NA_aggregate
+LAC,XJ,2023,618190397,Latin America & Caribbean (excluding high income),WB_region_NA_aggregate
+LAC,XJ,2022,613861839,Latin America & Caribbean (excluding high income),WB_region_NA_aggregate
+LAC,XJ,2021,610122057,Latin America & Caribbean (excluding high income),WB_region_NA_aggregate
+LAC,XJ,2020,606535582,Latin America & Caribbean (excluding high income),WB_region_NA_aggregate
+TLA,T2,2025,651467364,Latin America & the Caribbean (IDA & IBRD countries),WB_region_NA_aggregate
+TLA,T2,2024,647003746,Latin America & the Caribbean (IDA & IBRD countries),WB_region_NA_aggregate
+TLA,T2,2023,642397939,Latin America & the Caribbean (IDA & IBRD countries),WB_region_NA_aggregate
+TLA,T2,2022,637837815,Latin America & the Caribbean (IDA & IBRD countries),WB_region_NA_aggregate
+TLA,T2,2021,633862610,Latin America & the Caribbean (IDA & IBRD countries),WB_region_NA_aggregate
+TLA,T2,2020,630051021,Latin America & the Caribbean (IDA & IBRD countries),WB_region_NA_aggregate
+LDC,XL,2025,1214167506,Least developed countries: UN classification,WB_region_NA_aggregate
+LDC,XL,2024,1186668913,Least developed countries: UN classification,WB_region_NA_aggregate
+LDC,XL,2023,1159744187,Least developed countries: UN classification,WB_region_NA_aggregate
+LDC,XL,2022,1133564482,Least developed countries: UN classification,WB_region_NA_aggregate
+LDC,XL,2021,1108233065,Least developed countries: UN classification,WB_region_NA_aggregate
+LDC,XL,2020,1082754466,Least developed countries: UN classification,WB_region_NA_aggregate
+LMY,XO,2025,6791684991,Low & middle income,WB_region_NA_aggregate
+LMY,XO,2024,6722971301,Low & middle income,WB_region_NA_aggregate
+LMY,XO,2023,6654784822,Low & middle income,WB_region_NA_aggregate
+LMY,XO,2022,6590522389,Low & middle income,WB_region_NA_aggregate
+LMY,XO,2021,6527758150,Low & middle income,WB_region_NA_aggregate
+LMY,XO,2020,6460393883,Low & middle income,WB_region_NA_aggregate
+LIC,XM,2025,767490169,Low income,WB_region_NA_aggregate
+LIC,XM,2024,747152629,Low income,WB_region_NA_aggregate
+LIC,XM,2023,727162058,Low income,WB_region_NA_aggregate
+LIC,XM,2022,707776045,Low income,WB_region_NA_aggregate
+LIC,XM,2021,689336827,Low income,WB_region_NA_aggregate
+LIC,XM,2020,670891024,Low income,WB_region_NA_aggregate
+LMC,XN,2025,2945282634,Lower middle income,WB_region_NA_aggregate
+LMC,XN,2024,2907379621,Lower middle income,WB_region_NA_aggregate
+LMC,XN,2023,2869695351,Lower middle income,WB_region_NA_aggregate
+LMC,XN,2022,2832445640,Lower middle income,WB_region_NA_aggregate
+LMC,XN,2021,2797047001,Lower middle income,WB_region_NA_aggregate
+LMC,XN,2020,2761575388,Lower middle income,WB_region_NA_aggregate
+MEA,ZQ,2025,828025185,"Middle East, North Africa, Afghanistan & Pakistan",WB_region_NA_aggregate
+MEA,ZQ,2024,813173936,"Middle East, North Africa, Afghanistan & Pakistan",WB_region_NA_aggregate
+MEA,ZQ,2023,797801454,"Middle East, North Africa, Afghanistan & Pakistan",WB_region_NA_aggregate
+MEA,ZQ,2022,782349366,"Middle East, North Africa, Afghanistan & Pakistan",WB_region_NA_aggregate
+MEA,ZQ,2021,767578451,"Middle East, North Africa, Afghanistan & Pakistan",WB_region_NA_aggregate
+MEA,ZQ,2020,756405281,"Middle East, North Africa, Afghanistan & Pakistan",WB_region_NA_aggregate
+MNA,XQ,2025,753903407,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",WB_region_NA_aggregate
+MNA,XQ,2024,741690916,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",WB_region_NA_aggregate
+MNA,XQ,2023,729077445,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",WB_region_NA_aggregate
+MNA,XQ,2022,716508657,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",WB_region_NA_aggregate
+MNA,XQ,2021,704458802,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",WB_region_NA_aggregate
+MNA,XQ,2020,692532027,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",WB_region_NA_aggregate
+TMN,T3,2025,748489811,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",WB_region_NA_aggregate
+TMN,T3,2024,736401764,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",WB_region_NA_aggregate
+TMN,T3,2023,723911670,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",WB_region_NA_aggregate
+TMN,T3,2022,711465045,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",WB_region_NA_aggregate
+TMN,T3,2021,699536053,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",WB_region_NA_aggregate
+TMN,T3,2020,687728758,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",WB_region_NA_aggregate
+MIC,XP,2025,6024194822,Middle income,WB_region_NA_aggregate
+MIC,XP,2024,5975818672,Middle income,WB_region_NA_aggregate
+MIC,XP,2023,5927622764,Middle income,WB_region_NA_aggregate
+MIC,XP,2022,5882746344,Middle income,WB_region_NA_aggregate
+MIC,XP,2021,5838421323,Middle income,WB_region_NA_aggregate
+MIC,XP,2020,5789502859,Middle income,WB_region_NA_aggregate
+NAC,XU,2025,383501065,North America,WB_region_NA_aggregate
+NAC,XU,2024,381330762,North America,WB_region_NA_aggregate
+NAC,XU,2023,376868838,North America,WB_region_NA_aggregate
+NAC,XU,2022,373011185,North America,WB_region_NA_aggregate
+NAC,XU,2021,370404678,North America,WB_region_NA_aggregate
+NAC,XU,2020,369671124,North America,WB_region_NA_aggregate
+INX,XY,2025,,Not classified,WB_region_NA_aggregate
+INX,XY,2024,,Not classified,WB_region_NA_aggregate
+INX,XY,2023,,Not classified,WB_region_NA_aggregate
+INX,XY,2022,,Not classified,WB_region_NA_aggregate
+INX,XY,2021,,Not classified,WB_region_NA_aggregate
+INX,XY,2020,,Not classified,WB_region_NA_aggregate
+OED,OE,2025,1402243571,OECD members,WB_region_NA_aggregate
+OED,OE,2024,1396826761,OECD members,WB_region_NA_aggregate
+OED,OE,2023,1387846131,OECD members,WB_region_NA_aggregate
+OED,OE,2022,1378591781,OECD members,WB_region_NA_aggregate
+OED,OE,2021,1371780402,OECD members,WB_region_NA_aggregate
+OED,OE,2020,1369306579,OECD members,WB_region_NA_aggregate
+OSS,S4,2025,13034928,Other small states,WB_region_NA_aggregate
+OSS,S4,2024,12931878,Other small states,WB_region_NA_aggregate
+OSS,S4,2023,12822134,Other small states,WB_region_NA_aggregate
+OSS,S4,2022,12699005,Other small states,WB_region_NA_aggregate
+OSS,S4,2021,12541889,Other small states,WB_region_NA_aggregate
+OSS,S4,2020,12417333,Other small states,WB_region_NA_aggregate
+PSS,S2,2025,2755649,Pacific island small states,WB_region_NA_aggregate
+PSS,S2,2024,2722467,Pacific island small states,WB_region_NA_aggregate
+PSS,S2,2023,2689224,Pacific island small states,WB_region_NA_aggregate
+PSS,S2,2022,2656049,Pacific island small states,WB_region_NA_aggregate
+PSS,S2,2021,2625493,Pacific island small states,WB_region_NA_aggregate
+PSS,S2,2020,2595522,Pacific island small states,WB_region_NA_aggregate
+PST,V4,2025,1132621782,Post-demographic dividend,WB_region_NA_aggregate
+PST,V4,2024,1128299339,Post-demographic dividend,WB_region_NA_aggregate
+PST,V4,2023,1121263972,Post-demographic dividend,WB_region_NA_aggregate
+PST,V4,2022,1117420833,Post-demographic dividend,WB_region_NA_aggregate
+PST,V4,2021,1116578102,Post-demographic dividend,WB_region_NA_aggregate
+PST,V4,2020,1117003860,Post-demographic dividend,WB_region_NA_aggregate
+PRE,V1,2025,1133132223,Pre-demographic dividend,WB_region_NA_aggregate
+PRE,V1,2024,1104843110,Pre-demographic dividend,WB_region_NA_aggregate
+PRE,V1,2023,1077143557,Pre-demographic dividend,WB_region_NA_aggregate
+PRE,V1,2022,1050180429,Pre-demographic dividend,WB_region_NA_aggregate
+PRE,V1,2021,1024018110,Pre-demographic dividend,WB_region_NA_aggregate
+PRE,V1,2020,997742595,Pre-demographic dividend,WB_region_NA_aggregate
+SST,S1,2025,20347135,Small states,WB_region_NA_aggregate
+SST,S1,2024,20193405,Small states,WB_region_NA_aggregate
+SST,S1,2023,20031262,Small states,WB_region_NA_aggregate
+SST,S1,2022,19852364,Small states,WB_region_NA_aggregate
+SST,S1,2021,19646549,Small states,WB_region_NA_aggregate
+SST,S1,2020,19472157,Small states,WB_region_NA_aggregate
+SAS,8S,2025,1692252900,South Asia,WB_region_NA_aggregate
+SAS,8S,2024,1677384532,South Asia,WB_region_NA_aggregate
+SAS,8S,2023,1662580579,South Asia,WB_region_NA_aggregate
+SAS,8S,2022,1648009565,South Asia,WB_region_NA_aggregate
+SAS,8S,2021,1634785356,South Asia,WB_region_NA_aggregate
+SAS,8S,2020,1621073417,South Asia,WB_region_NA_aggregate
+TSA,T5,2025,1692252900,South Asia (IDA & IBRD),WB_region_NA_aggregate
+TSA,T5,2024,1677384532,South Asia (IDA & IBRD),WB_region_NA_aggregate
+TSA,T5,2023,1662580579,South Asia (IDA & IBRD),WB_region_NA_aggregate
+TSA,T5,2022,1648009565,South Asia (IDA & IBRD),WB_region_NA_aggregate
+TSA,T5,2021,1634785356,South Asia (IDA & IBRD),WB_region_NA_aggregate
+TSA,T5,2020,1621073417,South Asia (IDA & IBRD),WB_region_NA_aggregate
+SSF,ZG,2025,1321654217,Sub-Saharan Africa ,WB_region_NA_aggregate
+SSF,ZG,2024,1289936286,Sub-Saharan Africa ,WB_region_NA_aggregate
+SSF,ZG,2023,1258809472,Sub-Saharan Africa ,WB_region_NA_aggregate
+SSF,ZG,2022,1228187451,Sub-Saharan Africa ,WB_region_NA_aggregate
+SSF,ZG,2021,1198069722,Sub-Saharan Africa ,WB_region_NA_aggregate
+SSF,ZG,2020,1168133785,Sub-Saharan Africa ,WB_region_NA_aggregate
+SSA,ZF,2025,1321531487,Sub-Saharan Africa (excluding high income),WB_region_NA_aggregate
+SSA,ZF,2024,1289814932,Sub-Saharan Africa (excluding high income),WB_region_NA_aggregate
+SSA,ZF,2023,1258689699,Sub-Saharan Africa (excluding high income),WB_region_NA_aggregate
+SSA,ZF,2022,1228067573,Sub-Saharan Africa (excluding high income),WB_region_NA_aggregate
+SSA,ZF,2021,1197970464,Sub-Saharan Africa (excluding high income),WB_region_NA_aggregate
+SSA,ZF,2020,1168035323,Sub-Saharan Africa (excluding high income),WB_region_NA_aggregate
+TSS,T6,2025,1321654217,Sub-Saharan Africa (IDA & IBRD countries),WB_region_NA_aggregate
+TSS,T6,2024,1289936286,Sub-Saharan Africa (IDA & IBRD countries),WB_region_NA_aggregate
+TSS,T6,2023,1258809472,Sub-Saharan Africa (IDA & IBRD countries),WB_region_NA_aggregate
+TSS,T6,2022,1228187451,Sub-Saharan Africa (IDA & IBRD countries),WB_region_NA_aggregate
+TSS,T6,2021,1198069722,Sub-Saharan Africa (IDA & IBRD countries),WB_region_NA_aggregate
+TSS,T6,2020,1168133785,Sub-Saharan Africa (IDA & IBRD countries),WB_region_NA_aggregate
+UMC,XT,2025,3078912188,Upper middle income,WB_region_NA_aggregate
+UMC,XT,2024,3068439051,Upper middle income,WB_region_NA_aggregate
+UMC,XT,2023,3057927413,Upper middle income,WB_region_NA_aggregate
+UMC,XT,2022,3050300704,Upper middle income,WB_region_NA_aggregate
+UMC,XT,2021,3041374322,Upper middle income,WB_region_NA_aggregate
+UMC,XT,2020,3027927471,Upper middle income,WB_region_NA_aggregate
+WLD,1W,2025,8215424893,World,WB_region_NA_aggregate
+WLD,1W,2024,8140897523,World,WB_region_NA_aggregate
+WLD,1W,2023,8062923417,World,WB_region_NA_aggregate
+WLD,1W,2022,7988550201,World,WB_region_NA_aggregate
+WLD,1W,2021,7919567995,World,WB_region_NA_aggregate
+WLD,1W,2020,7853863139,World,WB_region_NA_aggregate

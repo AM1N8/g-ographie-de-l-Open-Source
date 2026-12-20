@@ -1,0 +1,19 @@
+{
+  "snapshot": "2026-10-24T232431.842267Z-e6b49e89",
+  "preparation": "b41a504449cfd615",
+  "natural_earth_file": "data/raw/natural_earth/2026-10-24T232431.842267Z-e6b49e89/geojson/ne_10m_admin_0_countries.geojson",
+  "layers": {
+    "economies_polygons": 227,
+    "economies_points": 227,
+    "economies_quarterly_points": 5294,
+    "collab_flows_annual": 25285,
+    "ne_countries": 258
+  },
+  "flows_not_drawn_unmapped_endpoint": 73,
+  "tiebreak_resolved": [
+    "AU",
+    "BR",
+    "FR",
+    "KZ"
+  ]
+}

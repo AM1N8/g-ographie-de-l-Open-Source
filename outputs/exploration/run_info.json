@@ -1,0 +1,8 @@
+{
+  "snapshot": "2026-10-24T232431.842267Z-e6b49e89",
+  "reference_preparation": "b41a504449cfd615",
+  "data_directory": "/home/cdxv/Documents/OPEN_SAUCE/liverable/outputs/prepared",
+  "python": "3.11.15",
+  "pandas": "3.1.0",
+  "matplotlib": "3.11.2"
+}

@@ -1,0 +1,4 @@
+target,reason,codes
+natural_earth,ambiguous,4
+natural_earth,no_code_match,7
+world_bank,no_code_match,20

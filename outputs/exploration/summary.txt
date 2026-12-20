@@ -1,0 +1,11 @@
+Exploration des données GitHub 2020-2025
+
+Tables lues : 16
+Comptes développeurs : 5426 lignes, 229 codes GitHub
+Pushes : 4191 lignes
+Correspondances absentes ou ambiguës : 31 lignes
+USA : 9,763,122 comptes au T1 2020, 30,298,253 au T4 2025
+
+Attention : developer_accounts est un stock de comptes (actifs ou non), pas un nombre
+de nouveaux développeurs. Les cellules vides restent des observations absentes, pas des zéros.
+Le pourcentage missing_cell_pct est calculé sur toutes les cellules de chaque table.

@@ -1,0 +1,17 @@
+dataset,rows,columns,missing_cells,missing_cell_pct
+developers,5426,6,603,1.852193
+distinct_dataset_counts_by_quarter_by_economy,5462,6,636,1.940681
+distinct_economy_counts_by_quarter_by_dataset,192,4,0,0.0
+economy_collaborators,78042,9,20412,2.906127
+excluded_wb_aggregates,294,6,6,0.340136
+geographic_correspondences,234,8,73,3.899573
+git_pushes,4191,6,329,1.308359
+github_coverage,42504,6,24,0.009411
+languages,170990,8,23772,1.737821
+licenses,20540,7,2740,1.905689
+organizations,4373,6,345,1.314887
+population,1302,4,0,0.0
+population_coverage,1302,3,0,0.0
+repositories,5404,6,617,1.902911
+topics,76937,7,20876,3.87627
+unmatched_github_codes,31,3,0,0.0
